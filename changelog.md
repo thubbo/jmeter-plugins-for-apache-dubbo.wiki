@@ -1,7 +1,7 @@
 [V1.2.6](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.2.6)
 
-1.增加dubbo参数支持：connections、loadbalance、async
-2.优化ReferenceConfigCache的使用，为了让页面上所有参数修改后立即生效，使用自定义cacheKeyGenerator构建ReferenceConfig对象，保证页面参数不变情况下使用同一个cache对象，如果参数发生变化立即重新生成ReferenceConfig对象并且put到cache中。
+1. 增加dubbo参数支持：connections、loadbalance、async
+2. 优化ReferenceConfigCache的使用，为了让页面上所有参数修改后立即生效，使用自定义cacheKeyGenerator构建ReferenceConfig对象，保证页面参数不变情况下使用同一个cache对象，如果参数发生变化立即重新生成ReferenceConfig对象并且put到cache中。
 
 [V1.2.5](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.2.5)
 1. 增加group参数支持
