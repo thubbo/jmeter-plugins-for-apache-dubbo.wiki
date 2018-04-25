@@ -1,3 +1,8 @@
+[V1.2.7](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.2.7)
+
+1. 优化GUI输入数据校验，例如：输入空格校验等。
+2. 优化GUI使用体验，解决问题 [#3](https://github.com/ningyu1/jmeter-plugins-dubbo/issues/3)，例如：表格失去焦点自动退出编辑模式 
+
 [V1.2.6](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.2.6)
 
 1. 增加dubbo参数支持：connections、loadbalance、async
