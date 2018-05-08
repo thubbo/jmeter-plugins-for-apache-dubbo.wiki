@@ -1,3 +1,8 @@
+[V1.3.1](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.1)
+
+1. 调整注册中心协议配置，修改 dubbo@直连 -> none@直连
+2. 增加RPC协议配置，dubbo、rmi、hessian、webservice、memcached、redis
+
 [V1.3.0](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.0)
 
 1. 剔除jmeter classpath下需要依赖引用dubbo服务端的api-jar，优化后使用方式没有任何变化，参数传值方式也没变
