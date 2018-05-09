@@ -1,3 +1,15 @@
+[V1.3.2](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.2)
+
+# What is new:
+
+1. Remove the Chinese description on the GUI
+2. Increase the ConsistentHash LoadBalance configuration
+
+# 新版改进：
+
+1. 去掉界面上所有中文
+2. 增加ConsistentHash LoadBalance配置
+
 [V1.3.1](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.1)
 
 1. 调整注册中心协议配置，修改 dubbo@直连 -> none@直连
