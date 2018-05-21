@@ -1,3 +1,17 @@
+[V1.3.3](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.3)
+
+# What is new:
+
+1. Change the license to apache license 2.0
+2. Change the comment to English
+3. Upgrade: Using V1.3.3, you need to upgrade the jmx script file produced by the old version. How to modify it? Use a text editor to open the jmx script file, replacing all: `cn.tsoft.framework.testing` with `io.github.ningyu`
+
+# 新版改进：
+
+1. 更改许可证为apache2.0
+2. 代码注释更改为英文
+3. 升级：使用V1.3.3需要升级老版本制作出来的jmx脚本文件，如何修改？使用文本编辑器打开jmx脚本文件，替换全部的：`cn.tsoft.framework.testing`为`io.github.ningyu`
+
 [V1.3.2](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.2)
 
 # What is new:
