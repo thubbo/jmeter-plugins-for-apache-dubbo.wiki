@@ -1,3 +1,13 @@
+[V1.3.4](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.4)
+
+# What is new:
+
+1. Add array type parameter support, see the parameter comparison table for details
+
+# 新版改进：
+
+1. 增加数组类型参数支持，具体查看参数对照表
+
 [V1.3.3](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.3)
 
 # What is new:
