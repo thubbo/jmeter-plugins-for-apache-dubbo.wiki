@@ -2,11 +2,11 @@
 
 # What is new:
 
-1. Add array type parameter support, see the parameter comparison table for details
+1. Add array type parameter support, see the [parameter comparison table](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97) for details
 
 # 新版改进：
 
-1. 增加数组类型参数支持，具体查看参数对照表
+1. 增加数组类型参数支持，具体查看[参数对照表](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/%E7%94%A8%E6%88%B7%E6%8C%87%E5%8D%97)
 
 [V1.3.3](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.3)
 
