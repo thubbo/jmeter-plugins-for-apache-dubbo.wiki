@@ -84,11 +84,11 @@ log4j-over-slf4j-1.7.5.jar
 
 ## Interface package
 
-### 1.3.x版本
+### V1.3.x
 
 No interface package dependencies are required.
 
-### 1.2.x版本
+### V1.2.x
 
 api-jar installation directory ${JMETER_HOME}\lib\ext.
 
