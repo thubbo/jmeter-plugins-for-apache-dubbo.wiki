@@ -121,8 +121,9 @@ Pass in the necessary parameters.
 3. `version`：Service version, consistent with service provider version
 4. `retries`：Remote service call retry times, not including the first call, do not need to retry set to 0
 5. `cluster`：Cluster, optional: failover/failfast/failsafe/failback/forking
-6. `Interface`：Full name of the class.
-7. Parameters support any type, base type use：`int、float、shot、double、long、byte、boolean、char`, Custom classes use the full name of the class。
-8. Parameter values, Base types use values directly, Class use json data.
-9. More Dubbo parameters -> [http://dubbo.apache.org/books/dubbo-user-book/references/xml/dubbo-reference.html](http://dubbo.apache.org/books/dubbo-user-book/references/xml/dubbo-reference.html)
+6. `group`: Service grouping, when an interface has multiple implementations, can be distinguished by grouping, and must be consistent with the service provider
+7. `interface`：Full name of the class
+8. Parameters support any type, base type use：`int、float、shot、double、long、byte、boolean、char`, Custom classes use the full name of the class
+9. Parameter values, Base types use values directly, Class use json data.
+10. More Dubbo parameters -> [http://dubbo.apache.org/books/dubbo-user-book/references/xml/dubbo-reference.html](http://dubbo.apache.org/books/dubbo-user-book/references/xml/dubbo-reference.html)
 
