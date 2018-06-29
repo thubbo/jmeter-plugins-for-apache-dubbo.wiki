@@ -56,7 +56,11 @@ Parameter is null, paramValue pass null or NULL or empty string，paramType is r
 
 ## Jmeter Version Support
 
-Jmeter version：3.0+
+3.0+
+
+## Dubbo Version Support
+
+2.5.x, 2.6.x
 
 ## Plug-in Install
 
