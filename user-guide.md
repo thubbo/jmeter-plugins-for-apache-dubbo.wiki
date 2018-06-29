@@ -112,7 +112,7 @@ Pass in the necessary parameters.
 
 ## Notes
 
-1. Use register multiple addresses use `,` split, Use direct connected address is provider `ip:port`
+1. Use register multiple addresses use `","` split, Use direct connected address is provider `ip:port`
 2. `timeout`：Service method invocation timeout (milliseconds)
 3. `version`：Service version, consistent with service provider version
 4. `retries`：Remote service call retry times, not including the first call, do not need to retry set to 0
