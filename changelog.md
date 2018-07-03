@@ -1,3 +1,21 @@
+[V1.3.5](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.5)
+
+# What is new:
+
+1. Solve the null parameter problem. Null parameter Passing empty string or null or NULL
+2. upgrade dubbo to 2.6.2
+
+# 新版改进：
+
+1. 解决空参问题，空参可传入空串或null或NULL
+2. 升级dubbo版本到2.6.2
+
+such as:
+
+参数为空时：paramValue传入null或NULL或空串，paramType必须传入，例如下图：
+
+![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
+
 [V1.3.4](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.4)
 
 # What is new:
