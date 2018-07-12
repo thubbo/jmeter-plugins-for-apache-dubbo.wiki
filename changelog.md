@@ -1,3 +1,17 @@
+[V1.3.6](https://github.com/dubbo/jmeter-plugins-dubbo/releases/tag/V1.3.6)
+
+# What is new:
+
+issue: #20 
+1. Parameter non - null check.
+2. The necessary parameter missing returns the exception information to jmeter.
+
+# 新版改进：
+
+issue: #20 
+1. 参数空格处理
+2. 必要的参数错误返回给jmeter的查看结果树中
+
 [V1.3.5](https://github.com/ningyu1/jmeter-plugins-dubbo/releases/tag/V1.3.5)
 
 # What is new:
