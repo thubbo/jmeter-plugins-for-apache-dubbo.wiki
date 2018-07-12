@@ -18,6 +18,14 @@ Change to
 sampleresult.default.encoding=UTF-8
 ```
 
+# 空参使用案例
+
+当有参数我们需要传入空时可参照此示例
+* paramType必须传入，例如下图：
+* paramValue传入null或NULL或空串
+
+![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
+
 # 复杂参数使用案例
 
 参数示例类
