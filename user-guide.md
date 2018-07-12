@@ -50,9 +50,11 @@
 
 <span style="color:blue">*ps. paramValue You can use the jmeter function，such as：{"att1":"foo-${__RandomString(5,12345,ids)}"}*</span>
 
-Parameter is null, paramValue pass null or NULL or empty string，paramType is required，such as：
+## Parameter is null, paramValue pass null or NULL or empty string，paramType is required，such as：
 
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
+
+### Complex parameter use cases: [FAQ](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/FAQ)
 
 ## Jmeter Version Support
 
