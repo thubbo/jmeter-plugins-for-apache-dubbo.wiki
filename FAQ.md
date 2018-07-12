@@ -20,6 +20,8 @@ sampleresult.default.encoding=UTF-8
 
 # 复杂参数传递示例
 
+参数示例类
+
 `io.githun.ningyu.MyClassVo`
 ```
 package io.githun.ningyu;
@@ -35,15 +37,6 @@ public class MyClassVo implements Serializable {
     }
 }
 ```
-
-* 参数类型为：`io.githun.ningyu.MyClassVo`
-    * paramType: `io.githun.ningyu.MyClassVo`
-    * paramValue: `{"name":"123456"}`
-
-* 参数类型为：`io.githun.ningyu.MyClassVo[]`
-    * paramType: `io.githun.ningyu.MyClassVo[]`
-    * paramValue: `[{"name":"123456"}]`
-
 `io.githun.ningyu.RequestVo<T>`
 ```
 package io.githun.ningyu;
@@ -63,6 +56,16 @@ public class RequestVo<T> implements Serializable {
     }
 }
 ```
+
+泛型参数示例
+
+* 参数类型为：`io.githun.ningyu.MyClassVo`
+    * paramType: `io.githun.ningyu.MyClassVo`
+    * paramValue: `{"name":"123456"}`
+
+* 参数类型为：`io.githun.ningyu.MyClassVo[]`
+    * paramType: `io.githun.ningyu.MyClassVo[]`
+    * paramValue: `[{"name":"123456"}]`
 
 * 参数类型为：`io.githun.ningyu.RequestVo<MyClassVo>`
     * paramType: `io.githun.ningyu.RequestVo`
