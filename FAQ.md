@@ -20,11 +20,20 @@ sampleresult.default.encoding=UTF-8
 
 # 空参使用案例
 
-当有参数我们需要传入空时可参照此示例
-* paramType必须传入，例如下图：
-* paramValue传入null或NULL或空串
+## 如果参数类型是基础类型或基础类型的包装类
+* paramType: 必须填写
+* paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`，例如下图：
 
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
+
+## 如果参数类型为复杂类型，例如`Map`、`List`、自定义`JavaBean`
+* paramType: 必须填写
+* paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`
+* paramValue: 填写`{}`表示new一个空对象所有属性都为空
+* 如果只想给对象中的某几个属性传值其余属性不传值，参考下面示例：
+    * 示例：对象中分别有三个属性 `attr1`、`attr2`、`attr3`
+        * paramValue: 填写`{"attr1":"val1", "attr2": , "attr3": }` 表示对象中`attr1`属性值为`val1`，其余两个属性`attr2`和`attr3`的值均为`null`
+        * `{"attr1":"val1", "attr2": , "attr3": }`  等价于 `{"attr1":"val1"}`
 
 # 复杂参数使用案例
 
