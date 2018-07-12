@@ -17,3 +17,73 @@ Modify `sampleresult.default.encoding` in jmeter.properties, file location: JMET
 Change to
 sampleresult.default.encoding=UTF-8
 ```
+
+# 复杂参数传递示例
+
+`io.githun.ningyu.MyClassVo`
+```
+package io.githun.ningyu;
+import java.io.Serializable;
+public class MyClassVo implements Serializable {
+    private static final long serialVersionUID = 2833248590539596892L;
+    private String name;
+    public void setName(String name) {
+        this.name= name;
+    }
+    public String getName() {
+        return name;
+    }
+}
+```
+
+* 参数类型为：`io.githun.ningyu.MyClassVo`
+    * paramType: `io.githun.ningyu.MyClassVo`
+    * paramValue: `{"name":"123456"}`
+
+* 参数类型为：`io.githun.ningyu.MyClassVo[]`
+    * paramType: `io.githun.ningyu.MyClassVo[]`
+    * paramValue: `[{"name":"123456"}]`
+
+`io.githun.ningyu.MyClassVo`
+```
+package io.githun.ningyu;
+import java.io.Serializable;
+public class RequestVo<T> implements Serializable {
+    private static final long serialVersionUID = -5111447619170259174L;
+    private T items = null;
+    public RequestVo(T items) {
+        super();
+        this.items = items;
+    }
+    public T getItems() {
+        return items;
+    }
+    public void setItems(T items) {
+        this.items = items;
+    }
+}
+```
+
+* 参数类型为：`io.githun.ningyu.RequestVo<MyClassVo>`
+    * paramType: `io.githun.ningyu.RequestVo`
+    * paramValue: `{"items": {"class": "io.githun.ningyu.MyClassVo","name": "123456"}}`
+
+* 参数类型为：`io.githun.ningyu.RequestVo<MyClassVo>[]`
+    * paramType: `io.githun.ningyu.RequestVo[]`
+    * paramValue: `[{"items": {"class": "io.githun.ningyu.MyClassVo","name": "123456"}}]`
+
+* 参数类型为：`java.util.List<MyClassVo>`
+    * paramType: `java.util.List`
+    * paramValue: `[{"class": "io.githun.ningyu.MyClassVo","name":"123456"}]`
+
+* 参数类型为：`java.util.List<MyClassVo>[]`
+    * paramType: `java.util.List[]`
+    * paramValue: `[[{"class": "io.githun.ningyu.MyClassVo","name":"123456"}]]`
+
+* 参数类型为：`java.util.Map<String, MyClassVo>`
+    * paramType: `java.util.Map`
+    * paramValue: `{"key":{"class": "io.githun.ningyu.MyClassVo","name":"123456"}}`
+
+* 参数类型为：`java.util.Map<String, MyClassVo>[]`
+    * paramType: `java.util.Map[]`
+    * paramValue: `[{"key":{"class": "io.githun.ningyu.MyClassVo","name":"123456"}}]`
