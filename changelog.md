@@ -2,14 +2,14 @@
 
 # What is new:
 
-issue: #20 
+issue: [#20](https://github.com/dubbo/jmeter-plugins-dubbo/issues/20)
 1. Parameter non - null check.
 2. The necessary parameter missing returns the exception information to jmeter.
 3. Solve complex type parameter null pass value.
 
 # 新版改进：
 
-issue: #20 
+issue: [#20](https://github.com/dubbo/jmeter-plugins-dubbo/issues/20)
 1. 参数空格处理
 2. 必要的参数错误返回给jmeter的查看结果树中
 3. 解决复杂类型参数空传值
