@@ -2,11 +2,9 @@
 
 ## [Parameter Comparison Table](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/ParameterComparisonTable)
 
-## Parameter is null, paramValue pass null or NULL or empty string，paramType is required，such as：
-
-![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
-
-### Complex parameter use cases: [FAQ](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/FAQ)
+## Use Case
+* Use case reference [FAQ](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/FAQ) for empty parameters
+* Use case reference [FAQ](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/FAQ) for complex parameters
 
 ## Jmeter Version Support
 
