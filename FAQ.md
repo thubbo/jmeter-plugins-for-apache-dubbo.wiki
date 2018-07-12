@@ -44,7 +44,7 @@ public class MyClassVo implements Serializable {
     * paramType: `io.githun.ningyu.MyClassVo[]`
     * paramValue: `[{"name":"123456"}]`
 
-`io.githun.ningyu.MyClassVo`
+`io.githun.ningyu.RequestVo<T>`
 ```
 package io.githun.ningyu;
 import java.io.Serializable;
