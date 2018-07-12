@@ -18,7 +18,7 @@ Change to
 sampleresult.default.encoding=UTF-8
 ```
 
-# 复杂参数传递示例
+# 复杂参数使用案例
 
 参数示例类
 
