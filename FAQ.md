@@ -37,6 +37,7 @@ sampleresult.default.encoding=UTF-8
 * paramValue: 填写`{"attr1":"null"}`表示后端接收到非`null`参数对象，对象中`attr1`属性值是一个`"null"`字符串，并不是`null`引用
 * paramValue: 填写`{"attr1":""}`表示后端接收到非`null`参数对象，对象中`attr1`属性值是一个空字符串
 * paramValue: 填写`{"attr1":}`这是一个错误的json格式，表示后端接收到`null`引用
+* paramValue: 填写`[]`表示集合、数组类的参数
 
 # 复杂参数使用案例
 
