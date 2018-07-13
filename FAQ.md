@@ -22,14 +22,14 @@ sampleresult.default.encoding=UTF-8
 
 ## 如果参数类型是基础类型或基础类型的包装类
 * paramType: 必须填写，基础类型名称 或 包装类完全名（含包名）
-* paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`，例如下图：
+* paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`（`""`表示后端接收到双引号字符串并非空串），例如下图：
 
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
 
 ## 如果参数类型为复杂类型，例如`Map`、`List`、自定义`JavaBean`
 * paramType: 必须填写，类完全名（含包名）
 * paramValue: 必须是合法的json格式数据，可以使用[bejson](https://www.bejson.com/)工具在线验证格式
-* paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`
+* paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`（`""`表示后端接收到双引号字符串并非空串）
 * paramValue: 填写`{}`表示new一个空对象所有属性都为空
 * 如果只想给对象中的某几个属性传值其余属性不传值，参考下面示例：
     * 示例：对象中分别有三个属性 `attr1`、`attr2`、`attr3`
