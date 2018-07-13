@@ -33,10 +33,10 @@ sampleresult.default.encoding=UTF-8
 * paramValue: 填写`{}`表示new一个空对象所有属性都为空
 * 如果只想给对象中的某几个属性传值其余属性不传值，参考下面示例：
     * 示例：对象中分别有三个属性 `attr1`、`attr2`、`attr3`
-        * paramValue: 填写`{"attr1":"val1", "attr2": , "attr3": }` 表示对象中`attr1`属性值为`val1`，其余两个属性`attr2`和`attr3`的值均为`null`
-        * `{"attr1":"val1", "attr2": , "attr3": }`  等价于 `{"attr1":"val1"}`
-* paramValue: 填写`{"attr1":"null"}`表示后端接收到的`attr1`的值是一个`"null"`字符串，并不是`null`引用
-* paramValue: 填写`{"attr1":""}`表示后端接收到的`attr1`的值是一个空字符串
+        * paramValue: 填写`{"attr1":"val1"}` 表示对象中`attr1`属性值为`val1`，其余两个属性`attr2`和`attr3`的值均为`null`
+* paramValue: 填写`{"attr1":"null"}`表示后端接收到非`null`参数对象，对象中`attr1`属性值是一个`"null"`字符串，并不是`null`引用
+* paramValue: 填写`{"attr1":""}`表示后端接收到非`null`参数对象，对象中`attr1`属性值是一个空字符串
+* paramValue: 填写`{"attr1":}`这是一个错误的json格式，表示后端接收到`null`引用
 
 # 复杂参数使用案例
 
