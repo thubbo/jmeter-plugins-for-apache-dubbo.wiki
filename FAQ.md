@@ -28,7 +28,7 @@ sampleresult.default.encoding=UTF-8
 
 ## 如果参数类型为复杂类型，例如`Map`、`List`、自定义`JavaBean`
 * paramType: 必须填写，类完全名（含包名）
-* paramValue: 必须是合法的json格式数据，需要掌握json格式知识，比如说集合、数组、map这些对应的json格式，可以使用[bejson](https://www.bejson.com/)工具在线验证格式
+* paramValue: 必须是合法的json格式数据，需要掌握json知识，比如说集合、数组、map这些使用什么json格式体现，json格式在线验证可以使用工具[bejson](https://www.bejson.com/)
 * paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`（`""`表示后端接收到双引号字符串并非空串）
 * paramValue: 填写`{}`表示new一个空对象所有属性都为空
 * 如果只想给对象中的某几个属性传值其余属性不传值，参考下面示例：
