@@ -21,7 +21,7 @@ sampleresult.default.encoding=UTF-8
 # 空参使用案例
 
 ## 如果参数类型是基础类型或基础类型的包装类
-* paramType: 必须填写
+* paramType: 必须填写，基础类型名称 或 包装类完全名（含包名）
 * paramValue: 填写`null`或`NULL`或不填写值(空)，不要填写 `""`，例如下图：
 
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/11.png)
