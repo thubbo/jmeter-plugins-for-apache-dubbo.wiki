@@ -34,6 +34,8 @@ sampleresult.default.encoding=UTF-8
     * 示例：对象中分别有三个属性 `attr1`、`attr2`、`attr3`
         * paramValue: 填写`{"attr1":"val1", "attr2": , "attr3": }` 表示对象中`attr1`属性值为`val1`，其余两个属性`attr2`和`attr3`的值均为`null`
         * `{"attr1":"val1", "attr2": , "attr3": }`  等价于 `{"attr1":"val1"}`
+* paramValue: 填写`{"attr1":"null"}`表示后端接收到的`attr1`的值是一个`"null"`字符串，并不是`null`引用
+* paramValue: 填写`{"attr1":""}`表示后端接收到的`attr1`的值是一个空字符串
 
 # 复杂参数使用案例
 
