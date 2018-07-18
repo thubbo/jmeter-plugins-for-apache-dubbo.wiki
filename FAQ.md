@@ -43,9 +43,9 @@ sampleresult.default.encoding=UTF-8
 
 参数示例类
 
-`io.githun.ningyu.MyClassVo`
+`io.github.ningyu.MyClassVo`
 ```
-package io.githun.ningyu;
+package io.github.ningyu;
 import java.io.Serializable;
 public class MyClassVo implements Serializable {
     private static final long serialVersionUID = 2833248590539596892L;
@@ -58,9 +58,9 @@ public class MyClassVo implements Serializable {
     }
 }
 ```
-`io.githun.ningyu.RequestVo<T>`
+`io.github.ningyu.RequestVo<T>`
 ```
-package io.githun.ningyu;
+package io.github.ningyu;
 import java.io.Serializable;
 public class RequestVo<T> implements Serializable {
     private static final long serialVersionUID = -5111447619170259174L;
@@ -80,34 +80,34 @@ public class RequestVo<T> implements Serializable {
 
 泛型参数示例
 
-* 参数类型为：`io.githun.ningyu.MyClassVo`
-    * paramType: `io.githun.ningyu.MyClassVo`
+* 参数类型为：`io.github.ningyu.MyClassVo`
+    * paramType: `io.github.ningyu.MyClassVo`
     * paramValue: `{"name":"123456"}`
 
-* 参数类型为：`io.githun.ningyu.MyClassVo[]`
-    * paramType: `io.githun.ningyu.MyClassVo[]`
+* 参数类型为：`io.github.ningyu.MyClassVo[]`
+    * paramType: `io.github.ningyu.MyClassVo[]`
     * paramValue: `[{"name":"123456"}]`
 
-* 参数类型为：`io.githun.ningyu.RequestVo<MyClassVo>`
-    * paramType: `io.githun.ningyu.RequestVo`
-    * paramValue: `{"items": {"class": "io.githun.ningyu.MyClassVo","name": "123456"}}`
+* 参数类型为：`io.github.ningyu.RequestVo<MyClassVo>`
+    * paramType: `io.github.ningyu.RequestVo`
+    * paramValue: `{"items": {"class": "io.github.ningyu.MyClassVo","name": "123456"}}`
 
-* 参数类型为：`io.githun.ningyu.RequestVo<MyClassVo>[]`
-    * paramType: `io.githun.ningyu.RequestVo[]`
-    * paramValue: `[{"items": {"class": "io.githun.ningyu.MyClassVo","name": "123456"}}]`
+* 参数类型为：`io.github.ningyu.RequestVo<MyClassVo>[]`
+    * paramType: `io.github.ningyu.RequestVo[]`
+    * paramValue: `[{"items": {"class": "io.github.ningyu.MyClassVo","name": "123456"}}]`
 
 * 参数类型为：`java.util.List<MyClassVo>`
     * paramType: `java.util.List`
-    * paramValue: `[{"class": "io.githun.ningyu.MyClassVo","name":"123456"}]`
+    * paramValue: `[{"class": "io.github.ningyu.MyClassVo","name":"123456"}]`
 
 * 参数类型为：`java.util.List<MyClassVo>[]`
     * paramType: `java.util.List[]`
-    * paramValue: `[[{"class": "io.githun.ningyu.MyClassVo","name":"123456"}]]`
+    * paramValue: `[[{"class": "io.github.ningyu.MyClassVo","name":"123456"}]]`
 
 * 参数类型为：`java.util.Map<String, MyClassVo>`
     * paramType: `java.util.Map`
-    * paramValue: `{"key":{"class": "io.githun.ningyu.MyClassVo","name":"123456"}}`
+    * paramValue: `{"key":{"class": "io.github.ningyu.MyClassVo","name":"123456"}}`
 
 * 参数类型为：`java.util.Map<String, MyClassVo>[]`
     * paramType: `java.util.Map[]`
-    * paramValue: `[{"key":{"class": "io.githun.ningyu.MyClassVo","name":"123456"}}]`
+    * paramValue: `[{"key":{"class": "io.github.ningyu.MyClassVo","name":"123456"}}]`
