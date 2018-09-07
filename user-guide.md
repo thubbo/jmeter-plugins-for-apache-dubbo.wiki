@@ -66,6 +66,14 @@ Pass in the necessary parameters.
 
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/6.png)
 
+## Registry
+
+1. Protocol=none, direct connection 
+2. Protocol=zookeeper, use zookeeper registration center
+3. Protocol=multicast, use multicast registration center
+4. Protocol=redis, use redis registration center
+5. Protocol=simple, use simple registration center
+
 ## Notes
 
 1. Use register multiple addresses use `","` split, Use direct connected address is provider `ip:port`
