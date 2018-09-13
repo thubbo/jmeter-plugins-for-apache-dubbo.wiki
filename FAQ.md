@@ -123,7 +123,7 @@ public class RequestVo<T> implements Serializable {
 
 ## 解决方法
 jmeter-dubbo-plugin在调用rpc之前会进行一次反序列化，反序列化的时候会优先找本地classpath下jar包中的类型，因此只需要将api-jar加入到jmeter的classpath即可，也就是说v1.3.x版本支持客户端无api-jar的调用，也支持客户端有api-jar的调用。
-
+![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/12.png)
 
 
 
