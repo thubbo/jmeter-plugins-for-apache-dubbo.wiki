@@ -112,7 +112,7 @@ public class RequestVo<T> implements Serializable {
     * paramType: `java.util.Map[]`
     * paramValue: `[{"key":{"class": "io.github.ningyu.MyClassVo","name":"123456"}}]`
 
-# 调用RPC报错：com.alibaba.dubbo.common.utils.PojoUtils.realize0 Failed to set pojo XXVO property timestamp value 2018-09-13 10:00:00(java.lang.String)
+# 调用RPC报错：java.lang.RuntimeException: Failed to set pojo TestVo property timestamp value 2018-09-13 10:00:00(class java.lang.String), cause: argument type mismatch
 
 ## 问题描述
 这个问题是我们反序列化的对象中使用了java.sql.timestamp类型，传入的json的值是“2018-09-13 10:32:00”，走泛化类型反序列化的时候出现错误。
