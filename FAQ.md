@@ -111,3 +111,19 @@ public class RequestVo<T> implements Serializable {
 * 参数类型为：`java.util.Map<String, MyClassVo>[]`
     * paramType: `java.util.Map[]`
     * paramValue: `[{"key":{"class": "io.github.ningyu.MyClassVo","name":"123456"}}]`
+
+# 调用RPC报错：com.alibaba.dubbo.common.utils.PojoUtils.realize0 Failed to set pojo XXVO property timestamp value 2018-09-13 10:00:00(java.lang.String)
+
+## 问题描述
+这个问题是我们反序列化的对象中使用了java.sql.timestamp类型，传入的json的值是“2018-09-13 10:32:00”，走泛化类型反序列化的时候出现错误。
+而且还有个奇怪现象是使用jmeter-dubbo-plugin-1.2.x的版本是不会出现错误的，使用jmeter-dubbo-plugin-1.3.x的版本会出现错误。
+
+## 问题分析
+其实这个问题的原因是：1.2.x需要jmeter的classpath下引入业务api jar包，1.3.x走泛化类型不需要引用api jar包，所以在类型转换是不一样的处理逻辑。
+
+## 解决方法
+jmeter-dubbo-plugin在调用rpc之前会进行一次反序列化，反序列化的时候会优先找本地classpath下jar包中的类型，因此只需要将api-jar加入到jmeter的classpath即可，也就是说v1.3.x版本支持客户端无api-jar的调用，也支持客户端有api-jar的调用。
+
+
+
+
