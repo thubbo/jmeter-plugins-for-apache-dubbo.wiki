@@ -1,3 +1,26 @@
+[V1.3.8](https://github.com/dubbo/jmeter-plugins-dubbo/releases/tag/V1.3.8)
+
+What is new:
+
+1. Enumeration type support. #34
+2. Support group to zookeeper,redis registration center. #33
+
+新版改进：
+1. 支持枚举类型参数。#34
+2. zookeeper、redis作为注册中心时增加group支持。 #33
+
+[V1.3.7](https://github.com/dubbo/jmeter-plugins-dubbo/releases/tag/V1.3.7)
+
+# What is new:
+
+1. Support to select provider from zookeeper. issue: #31 
+2. Upgrade dubbo version to [v2.6.4](https://github.com/apache/incubator-dubbo/releases/tag/dubbo-2.6.4).
+
+# 新版改进：
+
+1. 支持从zookeeper选择服务提供者，降低手动输入出错概率，issue: #31 
+2. 升级dubbo版本到[v2.6.4](https://github.com/apache/incubator-dubbo/releases/tag/dubbo-2.6.4)
+
 [V1.3.6](https://github.com/dubbo/jmeter-plugins-dubbo/releases/tag/V1.3.6)
 
 # What is new:
