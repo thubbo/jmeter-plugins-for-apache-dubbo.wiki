@@ -3,5 +3,6 @@
   * [English](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/user-guide)
 * Communication
   * [FAQ](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/FAQ)
+  * [ParameterComparisonTable](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/ParameterComparisonTable)
 * Information
   * [Chang Log](https://github.com/dubbo/jmeter-plugins-dubbo/wiki/changelog)
