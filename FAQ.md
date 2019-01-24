@@ -125,5 +125,13 @@ public class RequestVo<T> implements Serializable {
 jmeter-dubbo-plugin在调用rpc之前会进行一次反序列化，反序列化的时候会优先找本地classpath下jar包中的类型，因此只需要将api-jar加入到jmeter的classpath即可，也就是说v1.3.x版本支持客户端无api-jar的调用，也支持客户端有api-jar的调用。
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/12.png)
 
+# 调用RPC报错：No such extension com.alibaba.dubbo.common.serialize.Serialization by name dubbo
 
+请查看服务端使用的序列化类库是什么？插件只打包了默认序列化和fst，其余的序列化类库需要使用者手动将jar包放入`JMETER_HOME/lib/ext`下
+
+拿kryo举个例子，比如这个配置：
+```
+<dubbo:protocol name="dubbo" port="30001" serialization="kryo"/>
+```
+这个配置说明序列化用到了kryo，那么就要将kryo的jar包放入`JMETER_HOME/lib/ext`，jar包版本可以看服务端的依赖的版本
 
