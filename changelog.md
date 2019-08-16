@@ -1,4 +1,4 @@
-[releases](https://github.com/thubbo/jmeter-plugins-for-apache-dubbo/releases)
+[releases log](https://github.com/thubbo/jmeter-plugins-for-apache-dubbo/releases)
 
 [V1.3.8](https://github.com/dubbo/jmeter-plugins-dubbo/releases/tag/V1.3.8)
 
