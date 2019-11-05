@@ -135,3 +135,45 @@ jmeter-dubbo-plugin在调用rpc之前会进行一次反序列化，反序列化�
 ```
 这个配置说明序列化用到了kryo，那么就要将kryo的jar包放入`JMETER_HOME/lib/ext`，jar包版本可以看服务端的依赖的版本
 
+# DUPLICATE_CONFIGCENTERCONFIG
+
+重复的配置中心，这个问题是因为config center初始化后不允许修改并且只允许存在一个，我们在jmeter中反复修改config center中属性值后运行就会出现这个错误，由于目前ConfigCenterConfig对象无法销毁和重新刷新，因此只能重新打开jmeter，建议设置好配置中心的属性后试运行一下进行预热，如果要修改配置中心值需要重开jmeter后生效
+
+# MISS_INTERFACE
+
+没有设置接口信息
+
+# RETRIES_ERROR
+
+retries不是一个数字
+
+# TIMEOUT_ERROR
+
+timeout不是一个数字
+
+# CONNECTIONS_ERROR
+
+connections不是一个数字
+
+# GENERIC_SERVICE_IS_NULL
+
+没有找到泛化接口，可能是group、version不匹配
+
+# MISS_METHOD
+
+方法为空
+
+# MISS_ADDRESS
+
+配置中心或注册中心地址为空
+
+# UNKNOWN_EXCEPTION
+
+未知异常
+
+# RpcException
+
+参考Dubbo的错误编码，http://dubbo.apache.org/docs/2.7.x/api/com/alibaba/dubbo/rpc/RpcException.html
+
+
+
