@@ -1,4 +1,13 @@
-# 运行Jmeter时，响应数据中文乱码问题
+# 目录
+* [运行Jmeter时响应数据中文乱码问题](#运行Jmeter时响应数据中文乱码问题)
+* [空参使用案例](#空参使用案例)
+* [复杂参数使用案例](#复杂参数使用案例)
+* [java.sql.timestamp序列化问题](#java.sql.timestamp序列化问题)
+* [kryo序列化问题](#kryo序列化问题)
+* [错误码说明](#错误码说明)
+* [插件配置使用Nacos的Namespace](#插件配置使用Nacos的Namespace)
+
+# 运行Jmeter时响应数据中文乱码问题
 
 修改jmeter.properties中的`sampleresult.default.encoding`，文件位置：JMETER_HOME\bin\
 
@@ -112,7 +121,9 @@ public class RequestVo<T> implements Serializable {
     * paramType: `java.util.Map[]`
     * paramValue: `[{"key":{"class": "io.github.ningyu.MyClassVo","name":"123456"}}]`
 
-# 调用RPC报错：java.lang.RuntimeException: Failed to set pojo XXVO property timestamp value 2018-09-13 10:00:00(class java.lang.String), cause: argument type mismatch
+# java.sql.timestamp序列化问题
+
+调用RPC报错：java.lang.RuntimeException: Failed to set pojo XXVO property timestamp value 2018-09-13 10:00:00(class java.lang.String), cause: argument type mismatch
 
 ## 问题描述
 这个问题是我们反序列化的对象中使用了java.sql.timestamp类型，传入的json的值是“2018-09-13 10:32:00”，走泛化类型反序列化的时候出现错误。
@@ -125,7 +136,9 @@ public class RequestVo<T> implements Serializable {
 jmeter-dubbo-plugin在调用rpc之前会进行一次反序列化，反序列化的时候会优先找本地classpath下jar包中的类型，因此只需要将api-jar加入到jmeter的classpath即可，也就是说v1.3.x版本支持客户端无api-jar的调用，也支持客户端有api-jar的调用。
 ![](https://ningyu1.github.io/site/img/jmeter-plugins-dubbo/12.png)
 
-# 调用RPC报错：No such extension com.alibaba.dubbo.common.serialize.Serialization by name kryo
+# kryo序列化问题
+
+调用RPC报错：No such extension com.alibaba.dubbo.common.serialize.Serialization by name kryo
 
 请查看服务端使用的序列化类库是什么？插件只打包了默认序列化和fst，其余的序列化类库需要使用者手动将jar包放入`JMETER_HOME/lib/ext`下
 
@@ -135,47 +148,49 @@ jmeter-dubbo-plugin在调用rpc之前会进行一次反序列化，反序列化�
 ```
 这个配置说明序列化用到了kryo，那么就要将kryo的jar包放入`JMETER_HOME/lib/ext`，jar包版本可以看服务端的依赖的版本
 
-# DUPLICATE_CONFIGCENTERCONFIG
+# 错误码说明
+
+## DUPLICATE_CONFIGCENTERCONFIG
 
 重复的配置中心，这个问题是因为config center初始化后不允许修改并且只允许存在一个，我们在jmeter中反复修改config center中属性值后运行就会出现这个错误，由于目前ConfigCenterConfig对象无法销毁和重新刷新，因此只能重新打开jmeter，建议设置好配置中心的属性后试运行一下进行预热，如果要修改配置中心值需要重开jmeter后生效
 
-# MISS_INTERFACE
+## MISS_INTERFACE
 
 没有设置接口信息
 
-# RETRIES_ERROR
+## RETRIES_ERROR
 
 retries不是一个数字
 
-# TIMEOUT_ERROR
+## TIMEOUT_ERROR
 
 timeout不是一个数字
 
-# CONNECTIONS_ERROR
+## CONNECTIONS_ERROR
 
 connections不是一个数字
 
-# GENERIC_SERVICE_IS_NULL
+## GENERIC_SERVICE_IS_NULL
 
 没有找到泛化接口，可能是group、version不匹配
 
-# MISS_METHOD
+## MISS_METHOD
 
 方法为空
 
-# MISS_ADDRESS
+## MISS_ADDRESS
 
 配置中心或注册中心地址为空
 
-# UNKNOWN_EXCEPTION
+## UNKNOWN_EXCEPTION
 
 未知异常
 
-# RpcException
+## RpcException
 
 参考Dubbo的错误编码，http://dubbo.apache.org/docs/2.7.x/api/com/alibaba/dubbo/rpc/RpcException.html
 
-# Nacos存在Namespace隔离，插件该如何配置使用？
+# 插件配置使用Nacos的Namespace
 
 例如：
 nacos ip port：10.20.xx.10:8848
