@@ -2,7 +2,7 @@
 * [运行Jmeter时响应数据中文乱码问题](#运行Jmeter时响应数据中文乱码问题)
 * [空参使用案例](#空参使用案例)
 * [复杂参数使用案例](#复杂参数使用案例)
-* [java.sql.timestamp序列化问题](#java.sql.timestamp序列化问题)
+* [java.sql.timestamp序列化问题](#javasqltimestamp序列化问题)
 * [kryo序列化问题](#kryo序列化问题)
 * [错误码说明](#错误码说明)
 * [插件配置使用Nacos的Namespace](#插件配置使用Nacos的Namespace)
