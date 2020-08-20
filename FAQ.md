@@ -190,6 +190,8 @@ nacos namespace：5cbb70a5-xxx-xxx-xxx-d43479ae0932
 10.20.xx.10:8848
 ```
 
+[Dubbo和Nacos融合使用说明](https://nacos.io/zh-cn/docs/use-nacos-with-dubbo.html)
+
 
 
 
