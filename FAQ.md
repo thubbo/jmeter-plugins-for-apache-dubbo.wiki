@@ -175,5 +175,21 @@ connections不是一个数字
 
 参考Dubbo的错误编码，http://dubbo.apache.org/docs/2.7.x/api/com/alibaba/dubbo/rpc/RpcException.html
 
+# Nacos存在Namespace隔离，插件该如何配置使用？
+
+例如：
+nacos ip port：10.20.xx.10:8848
+nacos namespace：5cbb70a5-xxx-xxx-xxx-d43479ae0932
+在address中输入如下
+```
+10.20.xx.10:8848?namespace=5cbb70a5-xxx-xxx-xxx-d43479ae0932
+```
+
+反之不使用namespace时，在address中输入如下
+```
+10.20.xx.10:8848
+```
+
+
 
 
